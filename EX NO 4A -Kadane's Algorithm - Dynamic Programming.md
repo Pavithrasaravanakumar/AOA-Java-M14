@@ -73,6 +73,7 @@ public class SolarEnergyMaximizer {
 }
 ```
 ## Output:
-image
-Result:
+<img width="321" height="142" alt="image" src="https://github.com/user-attachments/assets/feeb9eb8-a090-49b5-b0e3-6b559b202f06" />
+
+## Result:
 The program successfully Implemented and the output is verified.
